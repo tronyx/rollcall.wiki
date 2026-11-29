@@ -1,1 +1,16 @@
-Welcome to the rollcall wiki!
+# 📖 Documentation
+
+The [README](https://github.com/tronyx/rollcall/blob/develop/README.md) tells you what Rollcall does and how to start. These pages have all the other information.
+
+| Page | Contents |
+| --- | --- |
+| [📦 Installation](installation) | Requirements, running Rollcall with Docker Compose, and building it from source |
+| [🚀 Usage](usage) | Accounts and sharing, adding spools, weights, labels and NFC, tuned settings, prints from your slicer, equipment, settings, and the API |
+| [🐳 Docker](docker) | The images, their tags, the database volume, updates, and backups |
+| [⚙️ Configuration](configuration) | Every environment variable |
+| [🔗 Link parser](link-parser) | How Rollcall reads a product page, and what it does when a store blocks it |
+| [🏗️ Architecture](architecture) | The stack, the repository layout, and the data model |
+| [🧪 How it is tested](testing) | The tests, and the checks that GitHub runs on each change |
+| [🩺 Troubleshooting](troubleshooting) | Common problems, and what to do |
+
+To contribute, read the [contributing guide](https://github.com/tronyx/rollcall/blob/develop/.github/CONTRIBUTING.md). The [changelog](https://github.com/tronyx/rollcall/blob/develop/CHANGELOG.md) lists the changes in each release.
