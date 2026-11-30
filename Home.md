@@ -14,4 +14,4 @@ The [README](https://github.com/tronyx/rollcall/blob/develop/README.md) tells yo
 | [🧪 How it is tested](testing) | The tests, and the checks that GitHub runs on each change |
 | [🩺 Troubleshooting](troubleshooting) | Common problems, and what to do |
 
-To contribute, read the [contributing guide](https://github.com/tronyx/rollcall/blob/develop/.github/CONTRIBUTING.md). The [changelog](https://github.com/tronyx/rollcall/blob/develop/CHANGELOG.md) lists the changes in each release.
+To contribute, read the [contributing guide](https://github.com/tronyx/rollcall/blob/develop/.github/CONTRIBUTING.md). To support the project, see [Sponsoring Rollcall](https://github.com/tronyx/rollcall/blob/develop/.github/SPONSORS.md). The [changelog](https://github.com/tronyx/rollcall/blob/develop/CHANGELOG.md) lists the changes in each release.
