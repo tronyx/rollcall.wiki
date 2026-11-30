@@ -9,6 +9,7 @@ The [README](https://github.com/tronyx/rollcall/blob/develop/README.md) tells yo
 | [🖥️ Installing without Docker](native-install) | Running Rollcall as a service on Linux (Debian, Ubuntu, RHEL, Oracle Linux and others) or FreeBSD, with each database |
 | [🐳 Docker](docker) | The images, their tags, the database volume, updates, and backups |
 | [⚙️ Configuration](configuration) | Every environment variable |
+| [🔀 Reverse proxy](reverse-proxy) | HTTPS and your own address with nginx, Nginx Proxy Manager, Apache, Caddy, Traefik, HAProxy or Cloudflare Tunnel, and under a sub-path |
 | [🔗 Link parser](link-parser) | How Rollcall reads a product page, and what it does when a store blocks it |
 | [🏗️ Architecture](architecture) | The stack, the repository layout, and the data model |
 | [🧪 How it is tested](testing) | The tests, and the checks that GitHub runs on each change |
