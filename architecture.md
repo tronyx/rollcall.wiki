@@ -129,7 +129,7 @@ rollcall/
 
 ## 🗃️ Data model
 
-See [`backend/migrations/postgres/`](https://github.com/tronyx/rollcall/blob/develop/backend/migrations/postgres), or the single-file schema for [SQLite](https://github.com/tronyx/rollcall/blob/develop/backend/migrations/sqlite/0001_initial_schema.sql) and [MySQL/MariaDB](https://github.com/tronyx/rollcall/blob/develop/backend/migrations/mysql/0001_initial_schema.sql). Key choices:
+See [`backend/migrations/postgres/`](https://github.com/tronyx/rollcall/blob/main/backend/migrations/postgres), or the single-file schema for [SQLite](https://github.com/tronyx/rollcall/blob/main/backend/migrations/sqlite/0001_initial_schema.sql) and [MySQL/MariaDB](https://github.com/tronyx/rollcall/blob/main/backend/migrations/mysql/0001_initial_schema.sql). Key choices:
 
 - **Filament vs spool.** `filaments` is the product (brand, material, color, manufacturer specs, scraped source). `spools` is a physical roll with its own weight, price, location and status. A second roll of the same color reuses the filament row and its specs.
 - **Materials and locations are tables, not enums**, so you can add "PLA-WOOD" or "AMS Slot 5" from the UI. Status and event kinds are a fixed list of text values, kept by a `CHECK`, because code branches on them.

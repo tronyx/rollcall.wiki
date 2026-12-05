@@ -49,7 +49,7 @@ The install script:
 3. Writes a settings file, using SQLite, so Rollcall works right away with no database server.
 4. Sets up the service (systemd on Linux, rc.d on FreeBSD), turns it on at boot, and starts it.
 
-Then open `http://SERVER:8080` and create the first account, which is the admin. If you make Rollcall reachable from the internet, put it behind a [reverse proxy](reverse-proxy) with HTTPS; see the [security policy](https://github.com/tronyx/rollcall/blob/develop/.github/SECURITY.md).
+Then open `http://SERVER:8080` and create the first account, which is the admin. If you make Rollcall reachable from the internet, put it behind a [reverse proxy](reverse-proxy) with HTTPS; see the [security policy](https://github.com/tronyx/rollcall/blob/main/.github/SECURITY.md).
 
 What goes where:
 
@@ -222,9 +222,9 @@ scripts/package-native.sh backend/target/release/rollcall frontend/build rollcal
 On Linux with systemd, and on FreeBSD, unpack `dist/rollcall-custom.tar.gz` and run its `install.sh` as above. On other systems, set up a service with your system's own tools:
 
 - Run `rollcall-server` as an unprivileged user.
-- Start it with the settings from [`packaging/rollcall.env`](https://github.com/tronyx/rollcall/blob/develop/packaging/rollcall.env) in its environment.
+- Start it with the settings from [`packaging/rollcall.env`](https://github.com/tronyx/rollcall/blob/main/packaging/rollcall.env) in its environment.
 - Point `STATIC_DIR` at the unpacked `static` folder.
 
-[`packaging/rollcall.service`](https://github.com/tronyx/rollcall/blob/develop/packaging/rollcall.service) and [`packaging/rollcall.rc`](https://github.com/tronyx/rollcall/blob/develop/packaging/rollcall.rc) show what the systemd and FreeBSD services do.
+[`packaging/rollcall.service`](https://github.com/tronyx/rollcall/blob/main/packaging/rollcall.service) and [`packaging/rollcall.rc`](https://github.com/tronyx/rollcall/blob/main/packaging/rollcall.rc) show what the systemd and FreeBSD services do.
 
 If the web interface won't build on the machine, build it anywhere with Node.js and copy `frontend/build` over: it's the same on every system.

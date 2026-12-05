@@ -2,7 +2,7 @@
 
 [← All documentation](Home)
 
-All settings are environment variables. For development, copy [`.env.example`](https://github.com/tronyx/rollcall/blob/develop/.env.example) to `backend/.env`.
+All settings are environment variables. For development, copy [`.env.example`](https://github.com/tronyx/rollcall/blob/main/.env.example) to `backend/.env`.
 
 Any variable can instead be read from a file: set `NAME_FILE` to the file's path, such as `DATABASE_URL_FILE=/run/secrets/database_url`. That's how [Docker secrets](#-docker-secrets) work. When both are set, the file wins.
 
